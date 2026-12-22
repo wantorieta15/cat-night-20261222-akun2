@@ -1,8 +1,8 @@
 # One Image: A Cat Working the Night Shift at a Convenience Store
 
 [![Make Fun bounty](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
-[![Rank](https://make.fun/badge/wantorieta15/cat-night-20261222-akun2/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
-[![Reward](https://make.fun/badge/wantorieta15/cat-night-20261222-akun2/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
+[![Rank](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/wantorieta15/cat-night-20261222-akun2/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
+[![Reward](https://make.fun/badge/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5/wantorieta15/cat-night-20261222-akun2/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5)
 
 A single 1024×1024 image for the Make Fun bounty
 [One Image: A Cat Working the Night Shift at a Convenience Store](https://make.fun/bounty/u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5).
