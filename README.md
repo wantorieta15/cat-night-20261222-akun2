@@ -18,11 +18,16 @@ someone who came in at 3 a.m. for exactly one thing. The glowing OPEN
 sign and the round moon in the window set the hour without a word of
 caption.
 
-The comedy is in the proportions: an employee too small for the job, a
-receipt far too long for the purchase, and a customer dressed for bed.
-Warm fluorescent light against blue night, the red apron popping
-against black fur, and one long white ribbon of paper leading the eye
-from till to banana keep the whole gag readable at thumbnail size.
+The comedy is in the proportions, and the timing is frozen at the exact
+second nobody reacts: one lone banana on the belt, a metre-plus ribbon
+of receipt already puddling on the floor and still printing, and a
+deadpan cat who will clearly not be the one to stop it. That single
+contrast — smallest possible purchase, longest possible paper trail —
+is the whole punchline, readable in one glance. An employee too small
+for the job and a customer dressed for bed complete the scene. Warm
+fluorescent light against blue night, the red apron popping against
+black fur, and the white receipt ribbon leading the eye from till to
+banana keep the gag clear even at thumbnail size.
 
 ## How to run
 
